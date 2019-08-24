@@ -1,4 +1,3 @@
-Welcome to the ib wiki!
 Fortrade - Online Forex and CFD Trading
 
 Fortrade trade with an ASIS regulated broker
